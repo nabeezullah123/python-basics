@@ -1,0 +1,11 @@
+a={1,2,3,4,5,6,7,8,9,10}
+b={1,2,3,4,7,8,9,10}
+print(a.intersection(b))
+print(a.difference(b))
+print(a.symmetric_difference(b))
+print(a.issubset(b))
+print(a.issuperset(b))
+print(a.isdisjoint(b))
+print(a.issubset(a))
+print(a.issuperset(a))
+print(a.union(b))

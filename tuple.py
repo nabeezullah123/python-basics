@@ -1,0 +1,11 @@
+tuple_1=1,2,3,4,'a','b','c'
+tuple_2=(1,2,3,4,'a','b','c')
+print(tuple_1)
+#tuple_2[0]='a'
+tuple_3=tuple_2[0],'3',tuple_2[4],tuple_2[2]
+print(tuple_3)
+a,b,c,d=tuple_3
+print(a)
+print(b)
+print(c)
+print(d)
